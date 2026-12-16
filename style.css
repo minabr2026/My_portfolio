@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #222;
+    line-height: 1.7;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+header h2 span {
+    color: #1680ed;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+
+.home {
+    min-height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 12%;
+    background: linear-gradient(to right, white 50%, #79b8f9 50%);
+    gap: 40px;
+}
+
+.home div {
+    max-width: 450px;
+}
+
+.home p:first-child {
+    color: #205b91;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.home h1 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.home h1 span {
+    color: #1680ed;
+}
+
+.home h3 {
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.home img {
+    width: 400px;
+    height: 420px;
+    object-fit: cover;
+}
+
+.home a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 20px;
+    border: 1px solid #1680ed;
+    color: #1680ed;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+
+section:not(.home) {
+    padding: 70px 12%;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.tag {
+    color: #205b91;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+#about > p:not(.tag) {
+    max-width: 800px;
+    color: #777;
+}
+
+.about {
+    display: flex;
+    gap: 40px;
+    margin-top: 35px;
+}
+
+.about div {
+    width: 50%;
+}
+
+.about h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: #777;
+}
+
+
+#skills {
+    background-color: #f7faff;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skills div {
+    background-color: white;
+    padding: 25px;
+}
+
+.skills h3 {
+    color: #1680ed;
+}
+
+.skills p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.projects div {
+    padding: 25px;
+    border: 1px solid #eee;
+}
+
+.projects h3 {
+    margin-bottom: 10px;
+}
+
+.projects p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+#academic {
+    background-color: #f7faff;
+}
+
+.academic {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.academic div {
+    background-color: white;
+    padding: 25px;
+    border-left: 3px solid #1680ed;
+}
+
+.academic h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.academic p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+#contact p {
+    margin-bottom: 12px;
+    color: #777;
+}
+
+#contact a {
+    color: #1680ed;
+    text-decoration: none;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f7faff;
+}
+
+footer p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        background: linear-gradient(to bottom, white 55%, #79b8f9 55%);
+    }
+
+    .home img {
+        width: 100%;
+        max-width: 350px;
+        height: 350px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about div {
+        width: 100%;
+    }
+
+    .skills,
+    .projects,
+    .academic {
+        grid-template-columns: 1fr;
+    }
+
+    section:not(.home) {
+        padding: 50px 8%;
+    }
+
+}
